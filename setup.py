@@ -1,0 +1,14 @@
+from setuptools import setup
+
+APP = ['clean.py']
+DATA_FILES = []
+OPTIONS = {
+    'argv_emulation': True,
+    'packages': ['required_package1', 'required_package2'],
+}
+
+setup(
+    app=APP,
+    data_files=DATA_FILES,
+    options={'py2app': OPTIONS},
+)

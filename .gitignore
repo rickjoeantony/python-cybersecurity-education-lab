@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.eggs/
+lib/
+lib64/
+*.spec
+
+# Sensitive / captured data - NEVER commit these
+keylog.txt
+camera.png
+logopening.png
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.pptx
+*.ico
+
+# Virtual environments
+venv/
+env312/
+env/
+.venv/
+ENV/
+
+# PyArmor
+.pyarmor/
+
+# PyInstaller outputs
+*.dist/
+*.exe
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Misc
+*.log
+*.bak
+*.tmp
+remote access
+choose
