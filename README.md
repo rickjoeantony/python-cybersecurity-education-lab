@@ -172,6 +172,37 @@ $env:RECEIVER_EMAIL = "receiver@gmail.com"
 
 ---
 
+## 🗺️ Roadmap
+
+### 🎓 Student Learning Path
+
+Follow this progression to go from Python fundamentals to understanding and defending against endpoint monitoring techniques:
+
+1. **Phase 1 — Python & Event Loops**
+   - Build familiarity with event-driven programming, loops, and state management in `game.py`.
+   - Practice handling user input and structured outputs with `password deploy.py` and `steal.py`.
+2. **Phase 2 — Endpoint Capture Mechanics**
+   - Study how webcam frames are captured with OpenCV in `img.py` and `clean.py`.
+   - Examine keyboard hook listeners (`pynput`) and silent screen capture (`pyautogui`) in `keylogger1.py` and `clean.py`.
+3. **Phase 3 — Exfiltration & Network Channels**
+   - Understand how captured artifacts (`keylog.txt`, `logopening.png`, `camera.png`) are packaged and sent over SMTP/SSL.
+   - Practice configuring secrets safely via environment variables instead of hardcoded credentials.
+4. **Phase 4 — Detection & Defense**
+   - Map each technique in the **Defensive Takeaways** table to real-world controls (EDR hooks, outbound SMTP firewall rules, webcam hardware indicators, and process monitoring).
+
+---
+
+### 🛠️ Repository & Feature Roadmap
+
+- [x] **Repo Cleanup:** Remove empty, broken, and placeholder scripts (`spiderman_4k.py`, `exam.py`, `tmr.py`, `setup.py`)
+- [ ] **Project Structure & Docs:** Sync the Project Structure tree in `README.md` with the active files and add a `requirements.txt`
+- [ ] **Credential & Code Hygiene:** Ensure all email/credential examples strictly use environment variables (`.env.example`) and add input validation/error handling across scripts
+- [ ] **Modularization:** Reorganize scripts into clear folders (`labs/`, `defenses/`, `demos/`) with per-module docstrings and usage guides
+- [ ] **Defensive Lab Exercises:** Add companion detection scripts (e.g., outbound SMTP monitor, active keyboard-hook / process auditor) for hands-on blue-team practice
+- [ ] **Testing & CI:** Add unit tests for non-hardware utilities and GitHub Actions linting (`ruff` / `flake8`)
+
+---
+
 ## 👨‍💻 Author
 
 **Rick Joe Antony**
